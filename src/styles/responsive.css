@@ -1,0 +1,135 @@
+@media (max-width: 1180px) {
+  :root { --header-height: 80px; }
+  .site-header { grid-template-columns: 1fr auto auto; gap: 1rem; }
+  .desktop-nav { display: none; }
+  .menu-toggle { display: block; order: 3; }
+  .mobile-menu { display: block; }
+  .button--header { margin-left: auto; }
+  .booking-panel form { grid-template-columns: repeat(3, 1fr); }
+  .booking-submit { width: 100%; }
+  .footer__top { grid-template-columns: 1.2fr 1fr 1fr; }
+  .footer__top .newsletter { grid-column: 2 / -1; }
+}
+
+@media (max-width: 900px) {
+  :root { --shell: min(90vw, 760px); }
+  .section { padding-block: clamp(5rem, 14vw, 8rem); }
+  .hero__content { justify-content: flex-end; padding-bottom: 9rem; }
+  .hero__title { font-size: clamp(3.8rem, 11vw, 7rem); }
+  .hero__lower { grid-template-columns: 1fr; gap: 2rem; }
+  .hero__award { right: 5vw; bottom: 2rem; }
+  .hero__scroll { display: none; }
+  .section-heading { grid-template-columns: 1fr; gap: 2rem; }
+  .section-heading > p { margin-left: 20%; }
+  .intro__grid { grid-template-columns: 1fr; }
+  .intro__visual { width: 78%; }
+  .intro__copy { padding-top: 0; }
+  .suite-grid { gap: 1rem; }
+  .suite-card { min-height: 590px; }
+  .experience-card, .experience-card--large, .experience-card--tall, .experience-card--wide { grid-column: span 6; min-height: 500px; }
+  .story { grid-template-columns: 1fr; min-height: auto; }
+  .story__visual { top: 0; z-index: 0; height: 72vh; }
+  .story__chapters { position: relative; z-index: 1; margin-top: -12vh; background: transparent; }
+  .story-chapter { min-height: 78vh; align-items: end; padding: 15vw 7vw 10vw; background: linear-gradient(transparent, rgba(8, 37, 34, .96) 38%); }
+  .gastronomy__layout { grid-template-columns: 1fr; }
+  .gastronomy__visual { width: 84%; height: 85vw; }
+  .gastronomy__content { margin-left: 12%; }
+  .chef-card { grid-template-columns: 80px 1fr; }
+  .chef-card > div:last-child { grid-column: 2; }
+  .gallery-item, .gallery-item--wide { grid-column: span 6; }
+  .testimonials__layout { grid-template-columns: 1fr; }
+  .testimonials__aside { display: grid; grid-template-columns: 1fr auto; align-items: end; }
+  .testimonials__aside .eyebrow { grid-column: 1 / -1; }
+  .rating-summary { margin: 0 0 .6rem; }
+  .availability__heading { grid-template-columns: 1fr; }
+  .availability__heading p:last-child { margin-top: 2rem; }
+  .booking-panel form { grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .booking-submit { min-height: 65px; }
+  .result-card { grid-template-columns: 180px 1fr; }
+  .result-card__price { grid-column: 2; text-align: left; }
+  .result-card__price .button { margin-left: 1.2rem; }
+  .modal__shell { grid-template-columns: 1fr; }
+  .modal__intro { position: static; }
+  .modal__note { grid-column: 1; }
+  .footer__top { grid-template-columns: 1fr 1fr; }
+  .footer__top .newsletter { grid-column: auto; }
+  .footer__bottom { flex-wrap: wrap; }
+}
+
+@media (max-width: 640px) {
+  :root { --shell: 89vw; --header-height: 72px; }
+  h2 { font-size: clamp(3rem, 15vw, 4.6rem); }
+  .site-header { padding-inline: 5.5vw; }
+  .site-header .brand > span { font-size: 1.45rem; }
+  .button--header { display: none; }
+  .mobile-menu { padding-top: 7rem; }
+  .mobile-menu__footer { flex-direction: column; gap: .7rem; }
+  .hero__media { background-position: 62% center; }
+  .hero__content { padding-bottom: 11.5rem; }
+  .hero__eyebrow { font-size: .58rem; }
+  .hero__title { font-size: clamp(3.05rem, 13.4vw, 4.4rem); line-height: .92; }
+  .hero__lower > p { max-width: 88%; }
+  .hero__actions { flex-direction: column; gap: 1.2rem; align-items: start; }
+  .hero__award { right: auto; bottom: 2rem; left: 5.5vw; }
+  .hero__award-score { font-size: 2rem; }
+  .section-heading > p { margin-left: 0; }
+  .intro__visual { width: 92%; padding-left: 7%; }
+  .stats { grid-template-columns: 1fr; }
+  .stats > div:nth-child(odd) { margin-right: 0; }
+  .suite-grid { grid-template-columns: 1fr; }
+  .suite-card, .suite-card--wide { grid-column: auto; min-height: 640px; }
+  .suite-card__details { flex-wrap: wrap; }
+  .experience-grid { display: block; }
+  .experience-card, .experience-card--large, .experience-card--tall, .experience-card--wide { min-height: 490px; margin-bottom: 1rem; }
+  .experience-card__arrow { opacity: 1; transform: none; }
+  .filters { flex-wrap: nowrap; margin-right: 0; padding-right: 0; overflow-x: auto; scrollbar-width: none; }
+  .filter-chip { flex: 0 0 auto; }
+  .story__visual { height: 65vh; }
+  .story-chapter { min-height: 70vh; padding-inline: 5.5vw; }
+  .story-chapter h3 { font-size: 3.8rem; }
+  .gastronomy__visual { width: 94%; height: 115vw; }
+  .gastronomy__content { margin-left: 0; }
+  .dining-list > div { grid-template-columns: 30px 1fr; }
+  .dining-list small { grid-column: 2; }
+  .chef-card { grid-template-columns: 58px 1fr; gap: 1.2rem; padding: 1.5rem; }
+  .chef-card__mark { width: 55px; }
+  .gallery-grid { gap: .65rem; }
+  .gallery-item, .gallery-item--wide, .gallery-item--portrait { grid-column: span 12; min-height: 430px; }
+  .gallery-item__meta { opacity: 1; transform: none; }
+  .testimonials__aside { display: block; }
+  .rating-summary { margin-top: 2rem; }
+  .testimonial { min-height: 610px; padding: 2rem; }
+  #testimonial-content blockquote { font-size: 2rem; }
+  .testimonial__controls { right: 2rem; bottom: 2rem; left: 2rem; }
+  .booking-panel form { grid-template-columns: 1fr; }
+  .booking-panel { padding-bottom: 2.2rem; }
+  .results-heading { display: block; }
+  .results-heading p { margin-top: 1rem; }
+  .result-card { grid-template-columns: 1fr; }
+  .result-card img { height: 220px; }
+  .result-card__price { grid-column: 1; }
+  .result-card__price .button { margin-left: 0; }
+  .final-cta { min-height: 92vh; }
+  .final-cta h2 { font-size: clamp(3.3rem, 14vw, 5rem); }
+  .footer__top { grid-template-columns: 1fr; }
+  .footer__bottom, .footer__bottom > div { align-items: flex-start; flex-direction: column; }
+  .back-to-top { top: 5rem; right: 6vw; }
+  .lightbox figure { width: 94vw; padding-block: 5rem 6rem; }
+  .lightbox__nav { top: auto; bottom: 1rem; }
+  .lightbox__nav--prev { left: calc(50% - 56px); }
+  .lightbox__nav--next { right: calc(50% - 56px); }
+  .lightbox__chrome { right: 1rem; left: 1rem; }
+  .modal { width: 100%; height: 100%; }
+  .modal__shell { max-height: 100%; padding: 4.5rem 1.5rem 2rem; }
+}
+
+@media (hover: none), (pointer: coarse) {
+  .cursor { display: none; }
+  .suite-card::before { display: none; }
+  .suite-card__image img, .experience-card__image img, .gallery-item img { transform: none !important; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { display: none; }
+  .hero__media, .final-cta__media { transform: none !important; }
+}
